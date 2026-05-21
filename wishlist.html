@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Wishlist Friki</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Wishlist Friki 🛍️</h1>
+
+<div class="menu">
+
+<a href="index.html">
+📦 Colección
+</a>
+
+<a href="stats.html">
+📊 Stats
+</a>
+
+</div>
+
+<div class="form-card">
+
+<h2>➕ Añadir wishlist</h2>
+
+<input id="wishNombre"
+placeholder="Nombre item">
+
+<input id="wishAnime"
+placeholder="Anime">
+
+<input id="wishPrecio"
+placeholder="Precio ¥">
+
+<input id="wishAhorrado"
+placeholder="Ahorrado ¥">
+
+<select id="wishPrioridad">
+
+<option>Alta</option>
+<option>Media</option>
+<option>Baja</option>
+
+</select>
+
+<input id="wishLink"
+placeholder="Link opcional">
+
+<button onclick="agregarWishlist()">
+
+Guardar wishlist
+
+</button>
+
+</div>
+
+<div id="wishlistContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

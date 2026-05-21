@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Collection Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="menu"></div>
+<h1>Anime Collection Tracker ✨</h1>
+
+<div class="top-stats">
+
+<div class="stat-card">
+<h3>Total merch</h3>
+<p id="totalMerch">0</p>
+</div>
+
+<div class="stat-card">
+<h3>Total gastado</h3>
+<p id="totalGastado">¥0</p>
+</div>
+
+<div class="stat-card">
+<h3>Anime dominante</h3>
+<p id="animeDominante">-</p>
+</div>
+
+</div>
+
+<div class="form-card">
+
+<h2>➕ Añadir merch</h2>
+
+<input id="anime" placeholder="Anime">
+
+<select id="categoria">
+<option>Llaveros</option>
+<option>Peluches</option>
+<option>Figuras</option>
+<option>Cartas</option>
+<option>Manga</option>
+<option>Posters</option>
+<option>Pines</option>
+<option>Ropa</option>
+</select>
+
+<input id="nombre" placeholder="Nombre item">
+
+<input id="cantidad" type="number" placeholder="Cantidad">
+
+<input id="precio" placeholder="Precio ¥">
+
+<input id="tienda" placeholder="Tienda">
+
+<input id="fecha" type="date">
+
+<button onclick="agregarMerch()">
+Guardar merch
+</button>
+
+</div>
+
+<div class="filter-card">
+
+<h2>🔎 Filtro</h2>
+
+<input id="filtroAnime"
+placeholder="Buscar anime..."
+oninput="mostrarColeccion()">
+
+</div>
+
+<div id="coleccion"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

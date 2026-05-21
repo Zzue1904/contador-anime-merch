@@ -1,0 +1,106 @@
+body{
+    margin:0;
+    padding:20px;
+    font-family:'Segoe UI';
+    background:
+    linear-gradient(#ffd9ef,#dbe5ff);
+    color:#444;
+    text-align:center;
+  }
+  
+  h1{
+    color:#8f6ed5;
+  }
+  
+  .top-stats{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+  
+  .stat-card,
+  .form-card,
+  .filter-card,
+  .item-card{
+    background:white;
+    border-radius:24px;
+    padding:20px;
+    margin:20px auto;
+    max-width:700px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  }
+  
+  .stat-card{
+    width:180px;
+  }
+  
+  input,
+  select{
+    width:90%;
+    padding:12px;
+    margin:8px 0;
+    border-radius:14px;
+    border:1px solid #ddd;
+    font-size:15px;
+  }
+  
+  button{
+    border:none;
+    padding:12px 18px;
+    border-radius:14px;
+    cursor:pointer;
+    background:#cfd9ff;
+    margin-top:10px;
+  }
+  
+  .item-card{
+    text-align:left;
+    border-left:10px solid #ffb7dc;
+  }
+  
+  .receipt{
+    background:#f8f8ff;
+    padding:14px;
+    border-radius:16px;
+    margin-top:10px;
+  }
+  
+  .anime{
+    color:#8f6ed5;
+    font-weight:bold;
+  }
+  
+  .categoria{
+    color:#ff7eb6;
+  }
+  
+  .precio{
+    color:#6b8cff;
+    font-weight:bold;
+  }
+  
+  .fecha{
+    color:#999;
+    font-size:14px;
+  }
+  
+  .delete-btn{
+    background:#ffb3b3;
+    margin-top:12px;
+  }
+
+  .menu{
+    margin-bottom:20px;
+  }
+  
+  .menu a{
+    text-decoration:none;
+    background:white;
+    padding:10px 16px;
+    border-radius:14px;
+    margin:5px;
+    display:inline-block;
+    color:#7d6ad8;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+  }
